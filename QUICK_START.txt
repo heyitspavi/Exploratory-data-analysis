@@ -1,0 +1,8 @@
+QUICK START
+1. Extract the ZIP file.
+2. Open the folder in VS Code, PyCharm, or a terminal.
+3. Install packages: pip install -r requirements.txt
+4. Run: python netflix_eda.py
+5. If the CSV cannot download automatically, download it from:
+   https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2021/2021-04-20/netflix_titles.csv
+   Save it as data/netflix_titles.csv and run again.
